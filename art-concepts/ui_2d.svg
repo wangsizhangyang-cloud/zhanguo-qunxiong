@@ -1,0 +1,276 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg0" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0e1318"/><stop offset="1" stop-color="#0a0e12"/>
+    </linearGradient>
+    <linearGradient id="chip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a333e"/><stop offset="1" stop-color="#1b222b"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6a5a2e"/><stop offset="1" stop-color="#4d4020"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b8a37e"/><stop offset="1" stop-color="#96825c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.4" r="0.6">
+      <stop offset="0" stop-color="#ffd54f" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#ffd54f" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.7" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.045 0"/>
+    </filter>
+    <filter id="rough">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03 0.06" numOctaves="3" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="7"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg0)"/>
+
+  <!-- ══════ 頂欄 ══════ -->
+  <rect x="0" y="0" width="1600" height="58" fill="#161d24"/>
+  <rect x="0" y="56" width="1600" height="3" fill="#6a5a2e"/>
+  <rect x="0" y="59" width="1600" height="1.5" fill="#ffd54f" opacity="0.4"/>
+
+  <!-- 國旗塊 -->
+  <g transform="translate(14,10)">
+    <rect width="96" height="38" rx="3" fill="url(#gold)" stroke="#ffd54f" stroke-width="2"/>
+    <text x="48" y="27" font-family="KaiTi,SimSun" font-size="24" fill="#ffd54f" text-anchor="middle">秦</text>
+  </g>
+
+  <!-- 資源璽印章 -->
+  <g font-family="SimSun">
+    <!-- 金 -->
+    <g transform="translate(130,10)">
+      <rect width="118" height="38" rx="4" fill="url(#chip)" stroke="#455a64"/>
+      <rect x="5" y="5" width="28" height="28" rx="3" fill="#7a2b1e" stroke="#5a1a10"/>
+      <text x="19" y="26" font-size="16" fill="#f5deb2" text-anchor="middle">金</text>
+      <text x="44" y="21" font-size="16" fill="#ffd54f">1,250</text>
+      <text x="44" y="33" font-size="10" fill="#7d8c96">+38/回合</text>
+    </g>
+    <!-- 糧 -->
+    <g transform="translate(258,10)">
+      <rect width="118" height="38" rx="4" fill="url(#chip)" stroke="#455a64"/>
+      <rect x="5" y="5" width="28" height="28" rx="3" fill="#2e5b2e" stroke="#1a3a1a"/>
+      <text x="19" y="26" font-size="16" fill="#d7ecc0" text-anchor="middle">糧</text>
+      <text x="44" y="21" font-size="16" fill="#ffd54f">8,600</text>
+      <text x="44" y="33" font-size="10" fill="#7d8c96">+12/回合</text>
+    </g>
+    <!-- 民 -->
+    <g transform="translate(386,10)">
+      <rect width="118" height="38" rx="4" fill="url(#chip)" stroke="#455a64"/>
+      <rect x="5" y="5" width="28" height="28" rx="3" fill="#5b4a1e" stroke="#3a2e0e"/>
+      <text x="19" y="26" font-size="16" fill="#e8d9a0" text-anchor="middle">民</text>
+      <text x="44" y="21" font-size="16" fill="#ffd54f">3.2萬</text>
+      <text x="44" y="33" font-size="10" fill="#7d8c96">民心 72</text>
+    </g>
+    <!-- 政 -->
+    <g transform="translate(514,10)">
+      <rect width="118" height="38" rx="4" fill="url(#chip)" stroke="#455a64"/>
+      <rect x="5" y="5" width="28" height="28" rx="3" fill="#1e3a5b" stroke="#122238"/>
+      <text x="19" y="26" font-size="16" fill="#cfe4f7" text-anchor="middle">政</text>
+      <text x="44" y="21" font-size="16" fill="#ffd54f">12</text>
+      <text x="44" y="33" font-size="10" fill="#7d8c96">每回合 +2</text>
+    </g>
+  </g>
+
+  <!-- 回合徽 -->
+  <g transform="translate(1300,10)">
+    <rect width="130" height="38" rx="4" fill="#1b222b" stroke="#455a64"/>
+    <text x="65" y="25" font-family="SimSun" font-size="15" fill="#b0bec5" text-anchor="middle">秦孝公 十三年</text>
+  </g>
+  <!-- 結束回合（金主按鈕） -->
+  <g transform="translate(1448,8)">
+    <rect width="136" height="42" rx="4" fill="url(#gold)" stroke="#ffd54f" stroke-width="2.5"/>
+    <rect x="4" y="4" width="128" height="34" rx="2" fill="none" stroke="#ffd54f" stroke-width="1" opacity="0.45"/>
+    <text x="68" y="28" font-family="KaiTi,SimSun" font-size="20" fill="#ffd54f" text-anchor="middle" letter-spacing="4">結束回合</text>
+  </g>
+
+  <!-- ══════ 左側圖標列 ══════ -->
+  <g transform="translate(10,74)">
+    <rect width="52" height="700" rx="6" fill="#161d24" stroke="#455a64"/>
+    <g font-family="SimSun" font-size="17" text-anchor="middle">
+      <g><rect x="8" y="12" width="36" height="36" rx="4" fill="#26313c" stroke="#6a5a2e" stroke-width="2"/><text x="26" y="36" fill="#ffd54f">地</text></g>
+      <g><rect x="8" y="60" width="36" height="36" rx="4" fill="#26313c" stroke="#455a64"/><text x="26" y="84" fill="#8fa3ad">政</text></g>
+      <g><rect x="8" y="108" width="36" height="36" rx="4" fill="#26313c" stroke="#455a64"/><text x="26" y="132" fill="#8fa3ad">策</text></g>
+      <g><rect x="8" y="156" width="36" height="36" rx="4" fill="#26313c" stroke="#455a64"/><text x="26" y="180" fill="#8fa3ad">軍</text></g>
+      <g><rect x="8" y="204" width="36" height="36" rx="4" fill="#26313c" stroke="#455a64"/><text x="26" y="228" fill="#8fa3ad">交</text></g>
+      <g><rect x="8" y="252" width="36" height="36" rx="4" fill="#26313c" stroke="#455a64"/><text x="26" y="276" fill="#8fa3ad">錄</text></g>
+    </g>
+  </g>
+
+  <!-- ══════ 地圖嵌板 ══════ -->
+  <g transform="translate(74,74)">
+    <!-- 外框：青銅雙線＋金角 -->
+    <rect width="940" height="688" rx="4" fill="#0b1216" stroke="#1a2028" stroke-width="6"/>
+    <rect x="6" y="6" width="928" height="676" fill="url(#paper)" stroke="#8a6d3b" stroke-width="2.5"/>
+    <ellipse cx="470" cy="300" rx="420" ry="300" fill="url(#glow)"/>
+    <!-- 四角金飾 -->
+    <g stroke="#ffd54f" stroke-width="3" fill="none">
+      <path d="M6 34 V6 H34 M934 34 V6 H906 M6 654 V682 H34 M934 654 V682 H906"/>
+    </g>
+    <!-- 海 -->
+    <path d="M700 6 L934 6 L934 682 L760 682 Q700 540 730 430 Q680 330 710 220 Q690 100 700 6 Z"
+      fill="#28323e" filter="url(#rough)"/>
+    <path d="M700 6 L934 6 L934 682 L760 682 Q700 540 730 430 Q680 330 710 220 Q690 100 700 6"
+      fill="none" stroke="#c99b3f" stroke-width="2" opacity="0.5"/>
+    <g stroke="#4a5a6c" stroke-width="2.5" fill="none" opacity="0.7">
+      <path d="M800 120 q18 -14 36 0 q-8 -20 18 -16 M850 260 q18 -14 36 0 q-8 -20 18 -16 M810 420 q18 -14 36 0 q-8 -20 18 -16 M860 560 q18 -14 36 0 q-8 -20 18 -16"/>
+    </g>
+    <!-- 七雄色塊 -->
+    <g filter="url(#rough)">
+      <path d="M60 200 Q150 130 260 170 Q330 210 315 310 Q250 350 200 320 Q110 340 80 290 Q60 250 60 200 Z" fill="#8a5a30" opacity="0.55"/>
+      <path d="M320 120 Q420 80 500 130 Q540 200 490 250 Q420 280 360 250 Q310 210 320 120 Z" fill="#4a3a5a" opacity="0.5"/>
+      <path d="M540 90 Q620 60 660 120 Q680 180 630 210 Q570 225 535 185 Q515 140 540 90 Z" fill="#3a5a6c" opacity="0.55"/>
+      <path d="M600 260 Q680 240 705 310 Q720 380 660 410 Q600 425 570 375 Q555 310 600 260 Z" fill="#2e4a4a" opacity="0.55"/>
+      <path d="M470 280 Q540 260 565 320 Q575 375 525 400 Q470 412 445 370 Q432 320 470 280 Z" fill="#7a3a30" opacity="0.5"/>
+      <path d="M380 290 Q440 270 462 325 Q470 372 430 396 Q382 408 356 372 Q342 325 380 290 Z" fill="#8a4a3a" opacity="0.5"/>
+      <path d="M200 380 Q330 350 440 400 Q560 440 640 410 Q700 400 720 450 Q730 520 670 570 Q560 640 400 650 Q260 655 190 590 Q140 520 160 450 Q170 400 200 380 Z" fill="#3e5a3a" opacity="0.5"/>
+    </g>
+    <!-- 國名 -->
+    <g font-family="KaiTi,SimSun" font-weight="bold" fill="#2a2416" opacity="0.55">
+      <text x="140" y="300" font-size="58">秦</text>
+      <text x="380" y="200" font-size="40">趙</text>
+      <text x="580" y="150" font-size="30">燕</text>
+      <text x="620" y="360" font-size="28">齊</text>
+      <text x="490" y="360" font-size="26">魏</text>
+      <text x="392" y="360" font-size="22">韓</text>
+      <text x="380" y="540" font-size="52">楚</text>
+    </g>
+    <!-- 河流金線 -->
+    <g fill="none">
+      <path d="M90 250 Q230 220 350 250 Q470 280 560 250 Q630 230 660 270" stroke="#1a2028" stroke-width="6"/>
+      <path d="M90 250 Q230 220 350 250 Q470 280 560 250 Q630 230 660 270" stroke="#c99b3f" stroke-width="2"/>
+      <path d="M180 540 Q320 510 450 540 Q570 565 660 540" stroke="#1a2028" stroke-width="6"/>
+      <path d="M180 540 Q320 510 450 540 Q570 565 660 540" stroke="#c99b3f" stroke-width="2"/>
+    </g>
+    <!-- 山剪影 -->
+    <g fill="#1a2028">
+      <path d="M300 230 l26 -34 l22 34 l18 -24 l20 26 l-86 6 Z"/>
+      <path d="M240 470 l24 -30 l20 30 l16 -20 l18 24 l-78 4 Z"/>
+    </g>
+    <!-- 關塞＋函谷關標 -->
+    <g>
+      <rect x="432" y="352" width="40" height="16" fill="#141a22"/>
+      <path d="M428 352 l24 -14 l24 14 Z" fill="#141a22"/>
+      <text x="388" y="346" font-family="SimSun" font-size="13" fill="#3a2f1a">函谷關</text>
+    </g>
+    <!-- 選中省高亮（金圈） -->
+    <circle cx="252" cy="286" r="40" fill="#ffd54f" opacity="0.12" stroke="#ffd54f" stroke-width="2.5"/>
+    <circle cx="252" cy="286" r="4" fill="#8a2626"/>
+    <text x="252" y="272" font-family="SimSun" font-size="15" fill="#2a2416" text-anchor="middle">咸陽</text>
+    <!-- 駐軍銘牌 -->
+    <g transform="translate(216,300)">
+      <rect width="72" height="24" rx="3" fill="#0a1a12" stroke="#8cbb6c" stroke-width="1.5"/>
+      <text x="36" y="17" font-family="SimSun" font-size="13" fill="#f2f6fa" text-anchor="middle">★白起 2.4万</text>
+    </g>
+    <!-- 圍城進度 -->
+    <g transform="translate(500,368)">
+      <rect width="70" height="9" rx="2" fill="#141419" stroke="#ef9a9a" stroke-width="1"/>
+      <rect width="46" height="9" fill="#f0c867"/>
+    </g>
+    <text x="500" y="362" font-family="SimSun" font-size="12" fill="#3a2f1a">圍大梁 46%</text>
+    <!-- 悬停tooltip -->
+    <g transform="translate(310,120)">
+      <rect width="190" height="86" rx="3" fill="#0a0e12" opacity="0.92" stroke="#f0c867"/>
+      <g font-family="SimSun" font-size="13">
+        <text x="10" y="22" fill="#e8d9a8">河西郡 · 魏</text>
+        <text x="10" y="42" fill="#d5dee6">归属：魏　城防 34%</text>
+        <text x="10" y="62" fill="#d5dee6">守军 2.4万 · 地形：山河</text>
+        <text x="10" y="80" fill="#8fa3ad">右键进攻 · 左键详情</text>
+      </g>
+    </g>
+    <!-- 底部提示條 -->
+    <rect x="10" y="656" width="520" height="22" rx="2" fill="#000" opacity="0.5"/>
+    <text x="18" y="671" font-family="SimSun" font-size="12" fill="#c2cdd4">左键选城 · 右键调兵/进攻 · 滚轮缩放 · 空格下一回合</text>
+  </g>
+
+  <!-- ══════ 右側欄 ══════ -->
+  <g transform="translate(1026,74)">
+    <rect width="560" height="688" rx="4" fill="#161d24" stroke="#455a64"/>
+    <rect x="0" y="0" width="560" height="3" fill="#6a5a2e"/>
+    <!-- 頁籤 -->
+    <g font-family="SimSun" font-size="16" text-anchor="middle">
+      <rect x="10" y="10" width="86" height="34" rx="3" fill="#1e2731" stroke="#ffd54f" stroke-width="2"/>
+      <text x="53" y="33" fill="#ffd54f">內政</text>
+      <rect x="104" y="10" width="86" height="34" rx="3" fill="#0f171c" stroke="#455a64"/>
+      <text x="147" y="33" fill="#7d8c96">外交</text>
+      <rect x="198" y="10" width="86" height="34" rx="3" fill="#0f171c" stroke="#455a64"/>
+      <text x="241" y="33" fill="#7d8c96">國策</text>
+      <rect x="292" y="10" width="86" height="34" rx="3" fill="#0f171c" stroke="#455a64"/>
+      <text x="335" y="33" fill="#7d8c96">將領</text>
+    </g>
+    <!-- 省卡 -->
+    <g transform="translate(10,58)">
+      <rect width="540" height="150" rx="4" fill="#1e2731" stroke="#8a6d3b" stroke-width="1.5"/>
+      <rect x="0" y="0" width="4" height="150" fill="#ffd54f"/>
+      <text x="18" y="30" font-family="KaiTi,SimSun" font-size="20" fill="#ffd54f" letter-spacing="3">河東郡</text>
+      <text x="440" y="30" font-family="SimSun" font-size="13" fill="#7d8c96">魏 · 中都城</text>
+      <g font-family="SimSun" font-size="14" fill="#b0bec5">
+        <text x="18" y="58">所屬</text><text x="120" y="58" fill="#eceff1">魏</text>
+        <text x="200" y="58">城防</text><text x="280" y="58" fill="#eceff1">34%</text>
+        <text x="340" y="58">守軍</text><text x="420" y="58" fill="#eceff1">2.4萬</text>
+        <text x="18" y="82">地形</text><text x="120" y="82" fill="#eceff1">山河（守+15%）</text>
+        <text x="200" y="82">產出</text><text x="280" y="82" fill="#eceff1">金120 糧90</text>
+      </g>
+      <rect x="18" y="96" width="240" height="10" rx="2" fill="#0a0e12" stroke="#455a64"/>
+      <rect x="18" y="96" width="82" height="10" fill="#f0c867"/>
+      <text x="266" y="106" font-family="SimSun" font-size="12" fill="#7d8c96">圍城進度 34/100</text>
+      <g transform="translate(430,96)">
+        <rect width="94" height="30" rx="3" fill="#523030" stroke="#c62828" stroke-width="1.5"/>
+        <text x="47" y="21" font-family="KaiTi,SimSun" font-size="16" fill="#ffcdd2" text-anchor="middle">強 攻</text>
+      </g>
+    </g>
+    <!-- 武將卡（剪影頭） -->
+    <g transform="translate(10,220)">
+      <rect width="540" height="120" rx="4" fill="#1e2731" stroke="#455a64"/>
+      <rect x="0" y="0" width="4" height="120" fill="#ffd54f"/>
+      <rect x="14" y="14" width="92" height="92" rx="4" fill="#0a0f16" stroke="#8a6d3b"/>
+      <ellipse cx="60" cy="52" rx="42" ry="38" fill="url(#glow)"/>
+      <path d="M60 22 q22 0 26 20 l-6 8 l12 12 l-40 40 l-40 -40 l12 -12 l-6 -8 q4 -20 26 -20 Z" fill="#05080c" stroke="#f5c76a" stroke-width="1.5"/>
+      <path d="M52 10 q-8 -22 4 -32 q2 18 -2 30 Z" fill="#05080c" stroke="#c62828" stroke-width="1.2"/>
+      <text x="128" y="40" font-family="KaiTi,SimSun" font-size="22" fill="#ffd54f">白起</text>
+      <g font-family="SimSun" font-size="12">
+        <rect x="196" y="22" width="56" height="20" rx="3" fill="#2a1214" stroke="#8a2626"/><text x="224" y="36" fill="#ef9a9a" text-anchor="middle">秦</text>
+        <rect x="260" y="22" width="76" height="20" rx="3" fill="#26313c" stroke="#455a64"/><text x="298" y="36" fill="#b0bec5" text-anchor="middle">統率 98</text>
+        <rect x="344" y="22" width="66" height="20" rx="3" fill="#26313c" stroke="#8a6d3b"/><text x="377" y="36" fill="#e0c9a6" text-anchor="middle">兵家</text>
+        <text x="128" y="66" fill="#b0bec5">武安君 · 大良造</text>
+        <text x="128" y="88" fill="#7d8c96">證《史記·白起王翦列傳》</text>
+        <text x="440" y="66" font-size="13" fill="#ffd54f">統軍 2.4萬</text>
+      </g>
+    </g>
+    <!-- 國策進度 -->
+    <g transform="translate(10,352)">
+      <rect width="540" height="120" rx="4" fill="#1e2731" stroke="#8a6d3b" stroke-width="1.5"/>
+      <text x="18" y="30" font-family="KaiTi,SimSun" font-size="18" fill="#ffd54f" letter-spacing="3">國策樹 · 獎勵耕戰</text>
+      <text x="440" y="30" font-family="SimSun" font-size="12" fill="#7d8c96">研發中 · 剩2回合</text>
+      <rect x="18" y="46" width="504" height="12" rx="2" fill="#0a0e12" stroke="#455a64"/>
+      <rect x="18" y="46" width="230" height="12" fill="#7cb342"/>
+      <g font-family="SimSun" font-size="13" fill="#b0bec5">
+        <text x="18" y="84">▶ 開阡陌</text><text x="150" y="84" fill="#7d8c96">金+15% 田產</text>
+        <text x="330" y="84">▶ 獎軍功</text><text x="440" y="84" fill="#7d8c96">攻+10%</text>
+        <text x="18" y="106" fill="#7d8c96">▶ 連坐法</text><text x="150" y="106" fill="#7d8c96">穩定+10</text>
+        <text x="330" y="106" fill="#7d8c96">▶ 廢井田</text><text x="440" y="106" fill="#7d8c96">糧+15%</text>
+      </g>
+    </g>
+    <!-- 戰報log -->
+    <g transform="translate(10,484)">
+      <rect width="540" height="150" rx="4" fill="#0e1318" stroke="#455a64"/>
+      <text x="14" y="26" font-family="SimSun" font-size="13" fill="#ffd54f">戰報</text>
+      <g font-family="SimSun" font-size="13">
+        <text x="14" y="52" fill="#e8d9a8">[秋] 白起拔新城，斬首二萬四千</text>
+        <text x="14" y="76" fill="#d5dee6">[秋] 楚使奉金三百，請盟於郢</text>
+        <text x="14" y="100" fill="#ef9a9a">[冬] 趙背河東之盟，信譽降至「反覆」</text>
+        <text x="14" y="124" fill="#7d8c96">[冬] 稷下學宮遣遊士入秦</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- 四角雲雷飾 -->
+  <g stroke="#6a5a2e" stroke-width="2.5" fill="none">
+    <path d="M0 26 V0 H26 M1600 26 V0 H1574 M0 874 V900 H26 M1600 874 V900 H1574"/>
+  </g>
+
+  <rect width="1600" height="900" filter="url(#grain)"/>
+</svg>

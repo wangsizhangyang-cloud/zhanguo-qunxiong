@@ -1,0 +1,13 @@
+# Godot 缓存
+.godot/
+
+# 系统文件
+Thumbs.db
+.DS_Store
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example

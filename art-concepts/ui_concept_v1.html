@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<title>戰國群雄 · UI 風格概念稿 v1（未實裝）</title>
+<style>
+  :root{
+    /* 對齊遊戲現有底色，疊加先秦青銅/漆器質感 */
+    --bg0:#0e1318; --bg1:#161d24; --bg2:#1e2731; --bg3:#26313c;
+    --line:#455a64;
+    --gold:#ffd54f; --gold-dim:#6a5a2e; --bronze:#8a6d3b;
+    --jade:#7cb342; --cinnabar:#c62828;
+  }
+  body{background:var(--bg0);color:#eceff1;font-family:'Microsoft YaHei',serif;padding:24px;margin:0}
+  h1{font-size:20px;color:var(--gold);letter-spacing:6px}
+  .note{color:#90a4ae;font-size:12px;margin-bottom:24px}
+  section{margin-bottom:36px}
+  h2{font-size:14px;color:var(--gold);border-bottom:1px solid var(--gold-dim);padding-bottom:6px;margin-bottom:14px;letter-spacing:3px}
+
+  /* ── 資源章：青銅璽印風 ── */
+  .resbar{display:flex;gap:10px;background:var(--bg1);border-bottom:2px solid var(--gold-dim);padding:10px 14px;width:fit-content;border-radius:0 0 6px 6px}
+  .res{display:flex;align-items:center;gap:8px;background:linear-gradient(180deg,var(--bg3),var(--bg2));border:1px solid var(--line);border-top:1px solid var(--gold-dim);border-radius:4px;padding:5px 12px}
+  .seal{width:22px;height:22px;border-radius:3px;background:#7a2b1e;color:#f5deb2;font-size:13px;font-weight:bold;display:flex;align-items:center;justify-content:center;box-shadow:inset 0 0 4px #4a150d;font-family:'SimSun',serif}
+  .res b{color:var(--gold);font-size:14px}
+  .res small{color:#90a4ae;font-size:10px}
+
+  /* ── 按鈕組 ── */
+  .btnrow{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+  .btn{padding:9px 22px;border-radius:4px;cursor:pointer;font-size:13px;letter-spacing:2px;position:relative;font-family:'Microsoft YaHei'}
+  .btn-default{background:linear-gradient(180deg,#2e4a5a,#24394a);border:1px solid #455a64;color:#eceff1}
+  .btn-default:hover{background:linear-gradient(180deg,#37617a,#2b4a5f)}
+  .btn-gold{background:linear-gradient(180deg,#6a5a2e,#4d4020);border:1px solid #ffd54f;color:#ffd54f;box-shadow:inset 0 0 8px rgba(255,213,79,.25)}
+  .btn-primary{background:linear-gradient(180deg,#3d6a3a,#2d5230);border:1px solid #7cb342;color:#d7ecc0}
+  .btn-danger{background:linear-gradient(180deg,#6a3e3e,#523030);border:1px solid #c62828;color:#ffcdd2}
+  .btn::after{content:'';position:absolute;inset:2px;border:1px solid rgba(255,255,255,.08);border-radius:2px;pointer-events:none}
+
+  /* ── 邊框樣式：回紋角飾 ── */
+  .frame{background:var(--bg1);border:2px solid var(--line);border-radius:6px;padding:16px;width:300px;position:relative}
+  .frame.bronze{border-color:var(--bronze);box-shadow:0 0 0 1px rgba(138,109,59,.35), inset 0 0 12px rgba(138,109,59,.12)}
+  .corner{position:absolute;width:14px;height:14px;border-color:var(--gold);border-style:solid;border-width:0}
+  .corner.tl{top:-2px;left:-2px;border-top-width:3px;border-left-width:3px}
+  .corner.tr{top:-2px;right:-2px;border-top-width:3px;border-right-width:3px}
+  .corner.bl{bottom:-2px;left:-2px;border-bottom-width:3px;border-left-width:3px}
+  .corner.br{bottom:-2px;right:-2px;border-bottom-width:3px;border-right-width:3px}
+  .frame h3{margin:0 0 10px;font-size:13px;color:var(--gold);letter-spacing:3px}
+  .frame .row{display:flex;justify-content:space-between;font-size:12px;padding:4px 0;border-bottom:1px dashed #37474f}
+  .frame .row span:last-child{color:#b0bec5}
+
+  /* ── 武將卡 ── */
+  .herocard{display:flex;gap:10px;background:var(--bg2);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:4px;padding:10px;width:320px}
+  .avatar{width:56px;height:56px;border-radius:4px;background:radial-gradient(circle at 35% 30%,#3d5266,#22303c);display:flex;align-items:center;justify-content:center;font-size:26px;color:#cfd8dc;border:1px solid var(--bronze);font-family:'KaiTi','SimSun',serif}
+  .herocard .info{flex:1}
+  .herocard .name{font-size:15px;color:var(--gold);font-family:'KaiTi',serif;letter-spacing:2px}
+  .tag{display:inline-block;background:#263238;border:1px solid #37474f;border-radius:3px;padding:1px 7px;margin:2px 2px;font-size:10px;color:#b0bec5}
+  .tag.qin{border-color:#c62828;color:#ef9a9a}
+  .tag.cross{border-color:var(--bronze);color:#e0c9a6}
+
+  /* ── 兵種圖標行 ── */
+  .icons{display:flex;gap:10px}
+  .icon{width:52px;height:52px;background:linear-gradient(180deg,#2b3a46,#1d2831);border:1px solid var(--line);border-radius:6px;display:flex;align-items:center;justify-content:center;flex-direction:column}
+  .icon svg{width:30px;height:30px}
+  .icon small{font-size:9px;color:#90a4ae;margin-top:2px}
+  .icon.sel{border-color:var(--gold);box-shadow:0 0 8px rgba(255,213,79,.35)}
+
+  /* ── 進度條（城防） ── */
+  .bar{height:12px;background:var(--bg0);border:1px solid var(--line);border-radius:2px;overflow:hidden;flex:1;margin-top:8px}
+  .bar i{display:block;height:100%;background:repeating-linear-gradient(45deg,#b5541c,#b5541c 6px,#a34a14 6px,#a34a14 12px)}
+</style>
+</head>
+<body>
+<h1>戰 國 群 雄</h1>
+<div class="note">UI 風格概念稿 v1 · 先秦青銅 × HOI4 佈局 · 僅供審閱，未實裝進遊戲</div>
+
+<section>
+  <h2>① 資源章（青銅璽印風）</h2>
+  <div class="resbar">
+    <div class="res"><span class="seal">金</span><b>1,250</b><small>金</small></div>
+    <div class="res"><span class="seal" style="background:#2e5b2e;box-shadow:inset 0 0 4px #143014">糧</span><b>8,600</b><small>糧</small></div>
+    <div class="res"><span class="seal" style="background:#5b4a1e;box-shadow:inset 0 0 4px #2e240d">民</span><b>3.2萬</b><small>民</small></div>
+    <div class="res"><span class="seal" style="background:#1e3a5b;box-shadow:inset 0 0 4px #0d1c2e">政</span><b>12</b><small>政</small></div>
+  </div>
+</section>
+
+<section>
+  <h2>② 按鈕組（金框 / 綠確認 / 赤戰爭）</h2>
+  <div class="btnrow">
+    <button class="btn btn-default">地圖</button>
+    <button class="btn btn-gold">結束回合</button>
+    <button class="btn btn-primary">招募</button>
+    <button class="btn btn-danger">宣戰</button>
+  </div>
+</section>
+
+<section>
+  <h2>③ 邊框樣式（回紋角飾）</h2>
+  <div style="display:flex;gap:20px">
+    <div class="frame">
+      <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+      <h3>河 東 郡</h3>
+      <div class="row"><span>所屬</span><span>魏</span></div>
+      <div class="row"><span>城防</span><span>34%</span></div>
+      <div class="row"><span>守軍</span><span>2.4萬</span></div>
+      <div class="bar"><i style="width:34%"></i></div>
+    </div>
+    <div class="frame bronze">
+      <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+      <h3>國 策</h3>
+      <div class="row"><span>獎勵耕戰</span><span>研發中 · 2回合</span></div>
+      <div class="row"><span>開阡陌</span><span>未解鎖</span></div>
+      <div class="row"><span>連坐法</span><span>未解鎖</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>④ 武將卡（篆體名牌）</h2>
+  <div class="herocard">
+    <div class="avatar">起</div>
+    <div class="info">
+      <div class="name">白起</div>
+      <div>
+        <span class="tag qin">秦</span>
+        <span class="tag">統率 98</span>
+        <span class="tag cross">兵家</span>
+        <span class="tag">客卿</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>⑤ 兵種圖標列（線性青銅紋）</h2>
+  <div class="icons">
+    <div class="icon sel"><svg viewBox="0 0 24 24" fill="none" stroke="#ffd54f" stroke-width="1.6"><path d="M4 20 L20 4 M13 4h7v7"/><path d="M4 20l4-1-3-3z" fill="#ffd54f"/></svg><small>強弩</small></div>
+    <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#b0bec5" stroke-width="1.6"><circle cx="7" cy="17" r="2.4"/><circle cx="17" cy="17" r="2.4"/><path d="M2 13h20l-2-5H4z"/></svg><small>戰車</small></div>
+    <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#b0bec5" stroke-width="1.6"><path d="M5 18c2-6 5-9 9-10M14 8l4-4m-4 4l4 4"/></svg><small>胡騎</small></div>
+    <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#b0bec5" stroke-width="1.6"><path d="M4 16h16M6 16V9c0-3 3-5 6-5s6 2 6 5v7M9 5v3m6-3v3"/></svg><small>甲士</small></div>
+    <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#b0bec5" stroke-width="1.6"><path d="M3 15c4-3 14-3 18 0M8 15V8h8v7M11 8V5h2v3"/></svg><small>水師</small></div>
+  </div>
+</section>
+</body>
+</html>

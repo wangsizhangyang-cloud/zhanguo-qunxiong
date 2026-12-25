@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>战国群雄 · 架构示意图</title>
+<style>
+body { background:#16181d; color:#e9eef4; font-family:"Microsoft YaHei",sans-serif; margin:0; padding:28px; }
+h1 { color:#f0c867; font-size:26px; margin:0 0 6px; }
+.sub { color:#b3bfca; font-size:13px; margin-bottom:22px; }
+.layer { background:#1e2127; border:1px solid #3b4049; border-radius:4px; padding:14px 18px; margin:0 0 14px; }
+.layer h2 { font-size:16px; color:#f0c867; margin:0 0 10px; }
+.layer h2 small { color:#8fa0ad; font-weight:normal; font-size:12px; }
+.row { display:flex; gap:12px; flex-wrap:wrap; }
+.box { background:#262a31; border:1px solid #4a545e; border-radius:3px; padding:10px 14px; font-size:13.5px; line-height:1.6; }
+.box b { color:#f0c867; }
+.box .tag { display:inline-block; font-size:11px; padding:1px 7px; margin-left:6px; border-radius:2px; background:#3a3f47; color:#c3ccd5; }
+.box.z { border-left:4px solid #f0c867; }
+.box.t { border-left:4px solid #8cbb6c; }
+.box.g { border-left:4px solid #95c6e4; }
+.arrow { color:#6d7683; font-size:20px; text-align:center; margin:-4px 0 6px; }
+.grid5 { display:grid; grid-template-columns:repeat(5,1fr); gap:10px; }
+</style>
+</head>
+<body>
+<h1>战国群雄 · 五层架构</h1>
+<div class="sub">史料 → 数据库 → 游戏系统 → 自动化测试 → 部署 ｜ 证据分级：证 / 推断 / 设</div>
+
+<div class="layer">
+	<h2>① 史料层 <small>每条关键数值带出处标签</small></h2>
+	<div class="row">
+		<div class="box"><b>《史记》《左传》</b><br>编年与战例 <span class="tag">证</span></div>
+		<div class="box"><b>《商君书》《荀子》</b><br>制度与兵制 <span class="tag">证</span></div>
+		<div class="box"><b>《墨子·公输》</b><br>攻城之械 <span class="tag">证</span></div>
+		<div class="box"><b>《战国策》《汉书》</b><br>纵横与食货 <span class="tag">证/推断</span></div>
+		<div class="box"><b>编制细节拟补</b><br>如燕塞上戍卒 <span class="tag">设</span></div>
+	</div>
+</div>
+<div class="arrow">↓　export_godot_data.mjs（重跑同步）　↓</div>
+
+<div class="layer">
+	<h2>② 数据库 / 资料库</h2>
+	<div class="row">
+		<div class="box"><b>data/*.json</b><br>87 省 · 190 武将 · 18 兵种</div>
+		<div class="box"><b>战国图鉴/兵种.html</b><br>六维雷达图鉴（资料库站点）</div>
+		<div class="box"><b>单位专属字段</b><br>unit_class · available_to<br>特色兵种独占</div>
+	</div>
+</div>
+<div class="arrow">↓</div>
+
+<div class="layer">
+	<h2>③ Godot 游戏系统（回合制 · HOI4 式）</h2>
+	<div class="grid5">
+		<div class="box z"><b>Statecraft</b><br>内政·外交承诺链<br>信誉 / 政点</div>
+		<div class="box z"><b>FocusTree</b><br>国策树 16 节点<br>诸子百家门槛<br>招揽游士 / 客卿</div>
+		<div class="box z"><b>Warfare</b><br>围城进度·强攻<br>类克制·军团</div>
+		<div class="box z"><b>MapView</b><br>87 省地图<br>缩放/拖动/悬停</div>
+		<div class="box z"><b>Sounds</b><br>编钟战鼓鐃埙瑟<br>国风战曲 BGM</div>
+	</div>
+</div>
+<div class="arrow">↓　每轮：25 个无头回归 + E2E　↓</div>
+
+<div class="layer">
+	<h2>④ 自动化测试 <small>run_tests.ps1 看门狗 · ALL GREEN</small></h2>
+	<div class="grid5">
+		<div class="box t"><b>test_focus/school</b><br>国策与学派门槛</div>
+		<div class="box t"><b>test_warfare/campaign</b><br>战斗·围城进度</div>
+		<div class="box t"><b>test_save/soak</b><br>存档·40 回合浸泡</div>
+		<div class="box t"><b>test_map_input</b><br>真实 GUI 输入管线</div>
+		<div class="box t"><b>e2e (Playwright)</b><br>线上 200/canvas/控制台</div>
+	</div>
+</div>
+<div class="arrow">↓　wrangler deploy + gh-pages 镜像　↓</div>
+
+<div class="layer">
+	<h2>⑤ 部署</h2>
+	<div class="row">
+		<div class="box g"><b>Cloudflare Worker</b><br>zhanguo-godot.workers.dev</div>
+		<div class="box g"><b>GitHub Pages</b><br>镜像（传播窗口抖动）</div>
+		<div class="box g"><b>离线 exe 包</b><br>内地分发</div>
+	</div>
+</div>
+</body></html>

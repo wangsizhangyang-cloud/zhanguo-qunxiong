@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#05070d"/>
+      <stop offset="0.45" stop-color="#1c2436"/>
+      <stop offset="0.75" stop-color="#5a3c1e"/>
+      <stop offset="1" stop-color="#7a4c1e"/>
+    </linearGradient>
+    <radialGradient id="moon" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffe08a" stop-opacity="0.9"/>
+      <stop offset="0.5" stop-color="#c99b3f" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#c99b3f" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.7" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.05 0"/>
+    </filter>
+    <filter id="rough">
+      <feTurbulence type="fractalNoise" baseFrequency="0.02 0.05" numOctaves="3" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="16"/>
+    </filter>
+    <linearGradient id="fog" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c98a3f" stop-opacity="0"/>
+      <stop offset="1" stop-color="#c98a3f" stop-opacity="0.4"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#sky)"/>
+
+  <!-- 月輪 -->
+  <circle cx="800" cy="250" r="300" fill="url(#moon)"/>
+  <circle cx="800" cy="250" r="105" fill="#f5c76a" opacity="0.9"/>
+
+  <!-- 流矢曳光 -->
+  <g stroke="#ffd54f" stroke-width="2.5" opacity="0.8">
+    <path d="M420 300 l140 -22 M438 306 l122 -18"/>
+    <path d="M1080 280 l150 -16 M1096 286 l134 -14"/>
+    <path d="M640 180 l120 26 M654 184 l106 22" opacity="0.5"/>
+  </g>
+
+  <!-- 亂雲遮月 -->
+  <g fill="#05070d" filter="url(#rough)">
+    <path d="M0 300 q200 -50 420 -12 q220 40 400 -16 q200 -60 400 -14 q200 46 380 -10 L1600 380 L0 380 Z"/>
+    <path d="M0 420 q240 -40 480 -4 q240 36 460 -14 L1600 500 L0 500 Z"/>
+  </g>
+  <g fill="none" stroke="#c98a3f" stroke-width="2" opacity="0.3" filter="url(#rough)">
+    <path d="M0 292 q200 -50 420 -12 q220 40 400 -16 q200 -60 400 -14 q200 46 380 -10"/>
+  </g>
+
+  <!-- 遠山三層 -->
+  <g filter="url(#rough)">
+    <path d="M0 520 L220 330 L400 460 L580 300 L780 470 L960 340 L1160 480 L1360 360 L1600 500 L1600 700 L0 700 Z" fill="#131822"/>
+    <path d="M0 610 L260 460 L460 570 L680 440 L900 590 L1120 460 L1340 580 L1600 480 L1600 780 L0 780 Z" fill="#1a2029"/>
+    <path d="M0 700 L300 590 L560 690 L840 580 L1120 700 L1400 600 L1600 690 L1600 860 L0 860 Z" fill="#232833"/>
+  </g>
+
+  <!-- ══ 函谷關城剪影 ══ -->
+  <g filter="url(#rough)">
+    <!-- 金邊層 -->
+    <g fill="none" stroke="#ffd54f" stroke-width="5" opacity="0.85" transform="translate(-5,-4)">
+      <path d="M560 620 h480 M560 620 v-46 h480 v46 M596 574 v-22 h30 v22 M648 574 v-22 h30 v22 M700 574 v-22 h30 v22 M752 574 v-22 h30 v22 M804 574 v-22 h30 v22 M856 574 v-22 h30 v22 M908 574 v-22 h30 v22 M960 574 v-22 h30 v22 M1012 574 v-22 h30 v22"/>
+      <path d="M700 528 h200 v-88 h-200 Z M686 440 l114 -66 l114 66"/>
+    </g>
+    <!-- 實體 -->
+    <g fill="#070a10">
+      <rect x="560" y="528" width="480" height="192"/>
+      <g>
+        <rect x="596" y="506" width="30" height="40"/><rect x="648" y="506" width="30" height="40"/>
+        <rect x="700" y="506" width="30" height="40"/><rect x="752" y="506" width="30" height="40"/>
+        <rect x="804" y="506" width="30" height="40"/><rect x="856" y="506" width="30" height="40"/>
+        <rect x="908" y="506" width="30" height="40"/><rect x="960" y="506" width="30" height="40"/>
+        <rect x="1012" y="506" width="30" height="40"/>
+      </g>
+      <rect x="700" y="440" width="200" height="88"/>
+      <path d="M686 440 L800 374 L914 440 Z"/>
+      <path d="M790 720 v-110 q46 -38 96 0 v110 Z" fill="#04060a"/>
+      <!-- 城樓旌旗 -->
+      <rect x="706" y="330" width="5" height="112"/>
+      <path d="M711 338 l120 18 l-26 24 l42 12 l-136 34 Z"/>
+      <rect x="886" y="330" width="5" height="112"/>
+      <path d="M891 338 l120 18 l-26 24 l42 12 l-136 34 Z"/>
+    </g>
+    <!-- 火盆光點 -->
+    <g fill="#ffb050">
+      <circle cx="700" cy="470" r="4"/><circle cx="760" cy="470" r="4"/>
+      <circle cx="840" cy="470" r="4"/><circle cx="900" cy="470" r="4"/>
+      <circle cx="620" cy="560" r="4"/><circle cx="980" cy="560" r="4"/>
+    </g>
+  </g>
+
+  <!-- ══ 峽谷崖壁框（近黑） ══ -->
+  <g filter="url(#rough)">
+    <path d="M0 0 L0 900 L300 900 L200 720 L340 560 L240 420 L360 260 L250 120 Z" fill="#070a10"/>
+    <path d="M1600 0 L1600 900 L1310 900 L1420 700 L1280 540 L1400 400 L1280 240 L1410 100 Z" fill="#070a10"/>
+  </g>
+  <g fill="none" stroke="#c98a3f" stroke-width="2" opacity="0.35" filter="url(#rough)">
+    <path d="M294 900 L200 720 L340 560 L240 420 L360 260 L250 120 L0 60"/>
+    <path d="M1316 900 L1420 700 L1280 540 L1400 400 L1280 240 L1410 100 L1600 70"/>
+  </g>
+
+  <!-- ══ 谷底古道＋行軍縱隊（剪影＋火把） ══ -->
+  <path d="M300 900 Q800 740 1300 900 Z" fill="#100d0a" filter="url(#rough)"/>
+  <g filter="url(#rough)">
+    <g fill="#04060a">
+      <g transform="translate(620,820)"><rect x="0" y="-30" width="18" height="34" rx="5"/><circle cx="9" cy="-37" r="8"/><rect x="22" y="-64" width="4" height="44"/></g>
+      <g transform="translate(680,838)"><rect x="0" y="-28" width="17" height="32" rx="5"/><circle cx="8" cy="-34" r="7"/><rect x="20" y="-60" width="4" height="42"/></g>
+      <g transform="translate(740,852)"><rect x="0" y="-30" width="18" height="34" rx="5"/><circle cx="9" cy="-37" r="8"/><rect x="22" y="-66" width="4" height="46"/></g>
+      <g transform="translate(800,858)"><rect x="0" y="-28" width="17" height="32" rx="5"/><circle cx="8" cy="-34" r="7"/><rect x="20" y="-60" width="4" height="42"/></g>
+      <g transform="translate(860,850)"><rect x="0" y="-30" width="18" height="34" rx="5"/><circle cx="9" cy="-37" r="8"/><rect x="22" y="-64" width="4" height="44"/></g>
+      <g transform="translate(920,836)"><rect x="0" y="-28" width="17" height="32" rx="5"/><circle cx="8" cy="-34" r="7"/><rect x="20" y="-60" width="4" height="42"/></g>
+      <g transform="translate(980,822)"><rect x="0" y="-30" width="18" height="34" rx="5"/><circle cx="9" cy="-37" r="8"/><rect x="22" y="-64" width="4" height="44"/></g>
+    </g>
+    <!-- 旌旗兩面 -->
+    <g>
+      <rect x="600" y="660" width="5" height="140" fill="#04060a"/>
+      <path d="M605 668 l100 14 l-22 20 l38 10 l-116 30 Z" fill="#04060a"/>
+      <path d="M605 664 l100 14" stroke="#c98a3f" stroke-width="2" opacity="0.8" fill="none"/>
+      <rect x="1010" y="660" width="5" height="140" fill="#04060a"/>
+      <path d="M1015 668 l-100 14 l22 20 l-38 10 l116 30 Z" fill="#04060a"/>
+      <path d="M1015 664 l-100 14" stroke="#c98a3f" stroke-width="2" opacity="0.8" fill="none"/>
+    </g>
+    <!-- 火把光點 -->
+    <g fill="#ffa040">
+      <circle cx="640" cy="760" r="5"/><circle cx="700" cy="778" r="5"/><circle cx="758" cy="792" r="5"/>
+      <circle cx="818" cy="798" r="5"/><circle cx="878" cy="790" r="5"/><circle cx="938" cy="776" r="5"/><circle cx="998" cy="762" r="5"/>
+    </g>
+    <g fill="#ffb050" opacity="0.35">
+      <circle cx="640" cy="760" r="16"/><circle cx="758" cy="792" r="16"/><circle cx="878" cy="790" r="16"/><circle cx="998" cy="762" r="16"/>
+    </g>
+  </g>
+
+  <!-- 谷中塵霧 -->
+  <rect x="0" y="620" width="1600" height="280" fill="url(#fog)"/>
+
+  <!-- 題字 -->
+  <text x="70" y="130" font-family="KaiTi,STKaiti,SimSun" font-size="62" fill="#ffd54f" letter-spacing="10" style="filter:url(#rough)">函谷關 · 場景概念</text>
+  <text x="74" y="178" font-family="SimSun" font-size="24" fill="#e8d9a0" opacity="0.85">秦據崤函之固 · 證《史記·蘇秦列傳》「秦，四塞之國」</text>
+
+  <rect width="1600" height="900" filter="url(#grain)"/>
+</svg>

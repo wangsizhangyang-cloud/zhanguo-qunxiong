@@ -1,0 +1,239 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="780" viewBox="0 0 1180 780">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a0f16"/><stop offset="0.65" stop-color="#1c2331"/><stop offset="1" stop-color="#3f2f1c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.42" r="0.55">
+      <stop offset="0" stop-color="#ffe08a" stop-opacity="0.85"/>
+      <stop offset="0.5" stop-color="#c99b3f" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#c99b3f" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="hui" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M0 0 h30 v30 h-30 z M5 5 h20 v20 h-20 z" fill="none" stroke="#242f3c" stroke-width="1.6"/>
+    </pattern>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.05 0"/>
+    </filter>
+    <filter id="rough">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03 0.06" numOctaves="3" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="8"/>
+    </filter>
+  </defs>
+  <rect width="1180" height="780" fill="url(#bg)"/>
+  <text x="30" y="48" font-family="KaiTi,SimSun" font-size="32" fill="#ffd54f" letter-spacing="10">兵種圖鑑 · 剪影風概念稿二（未實裝）</text>
+
+  <!-- ════ 韓·強弩兵 ════ -->
+  <g transform="translate(24,70)">
+    <rect width="356" height="330" rx="8" fill="url(#bg)" stroke="#8a6d3b" stroke-width="2"/>
+    <rect x="6" y="6" width="344" height="318" rx="6" fill="url(#hui)"/>
+    <ellipse cx="178" cy="130" rx="150" ry="110" fill="url(#glow)"/>
+    <g fill="#0a0f16" filter="url(#rough)">
+      <path d="M10 96 q90 -26 180 -2 q90 24 156 -8 L346 140 L10 140 Z"/>
+      <path d="M10 250 q110 -20 200 6 q70 18 136 -10 L346 286 L10 286 Z"/>
+    </g>
+    <!-- 跪姿裝弩兵剪影 -->
+    <g filter="url(#rough)">
+      <g fill="none" stroke="#ffd54f" stroke-width="4" opacity="0.9" transform="translate(-4,-3)">
+        <path d="M96 130 q-14 10 -10 26 l-22 12 l-4 18 l-24 6 l4 96 l-16 42 l130 4 l-14 -50 l2 -54 l26 -10 q26 -10 34 -34 l-14 -10 l4 -16 q-10 -26 -34 -28 q-34 -2 -32 0 Z"/>
+      </g>
+      <g fill="#070a0f">
+        <path d="M96 130 q-14 10 -10 26 l-22 12 l-4 18 l-24 6 l4 96 l-16 42 l130 4 l-14 -50 l2 -54 l26 -10 q26 -10 34 -34 l-14 -10 l4 -16 q-10 -26 -34 -28 q-34 -2 -32 0 Z"/>
+        <!-- 弩 -->
+        <path d="M120 148 L250 92" stroke="#070a0f" stroke-width="9"/>
+        <path d="M250 92 l-14 26 M250 92 l-30 16" stroke="#070a0f" stroke-width="6" fill="none"/>
+        <path d="M132 142 q70 -40 128 -46" stroke="#070a0f" stroke-width="3.5" fill="none"/>
+        <path d="M140 168 h94" stroke="#070a0f" stroke-width="7"/>
+        <g stroke="#f5c76a" stroke-width="1.6" opacity="0.5" fill="none">
+          <path d="M84 196 l44 -4 M80 220 l48 -2"/>
+        </g>
+      </g>
+    </g>
+    <rect x="6" y="240" width="344" height="84" fill="#0a0f16" opacity="0.72"/>
+    <rect x="18" y="248" width="320" height="66" rx="4" fill="#04070c" opacity="0.92"/>
+    <text x="32" y="292" font-family="KaiTi,SimSun" font-size="32" fill="#ffd54f">韓·強弩</text>
+    <text x="136" y="278" font-family="SimSun" font-size="14" fill="#c9b98a">天下之強弓勁弩皆從韓出</text>
+    <text x="136" y="300" font-family="SimSun" font-size="13" fill="#7d8c96">證《史記·蘇秦列傳》</text>
+  </g>
+
+  <!-- ════ 乘廣王卒（戰車） ════ -->
+  <g transform="translate(412,70)">
+    <rect width="356" height="330" rx="8" fill="url(#bg)" stroke="#8a6d3b" stroke-width="2"/>
+    <rect x="6" y="6" width="344" height="318" rx="6" fill="url(#hui)"/>
+    <ellipse cx="178" cy="130" rx="150" ry="110" fill="url(#glow)"/>
+    <g fill="#0a0f16" filter="url(#rough)">
+      <path d="M10 100 q90 -28 180 -4 q90 24 156 -8 L346 144 L10 144 Z"/>
+      <path d="M10 252 q110 -20 200 6 q70 18 136 -10 L346 288 L10 288 Z"/>
+    </g>
+    <!-- 雙馬馳車剪影 -->
+    <g filter="url(#rough)">
+      <g fill="none" stroke="#ffd54f" stroke-width="4" opacity="0.9" transform="translate(-4,-3)">
+        <path d="M70 168 l36 -8 l20 -30 l40 -4 l16 34 l34 8 l4 40 l-150 6 Z"/>
+        <circle cx="96" cy="228" r="22"/><circle cx="204" cy="228" r="22"/>
+        <path d="M118 128 q-24 -34 -10 -66 q18 24 34 44 M196 124 q10 -38 44 -48 q-6 30 -16 52"/>
+      </g>
+      <g fill="#070a0f">
+        <path d="M70 168 l36 -8 l20 -30 l40 -4 l16 34 l34 8 l4 40 l-150 6 Z"/>
+        <path d="M118 128 q-24 -34 -10 -66 q18 24 34 44 Z M196 124 q10 -38 44 -48 q-6 30 -16 52 Z"/>
+        <circle cx="96" cy="228" r="22"/><circle cx="204" cy="228" r="22"/>
+        <g stroke="#070a0f" stroke-width="3"><path d="M96 206 v44 M96 206 l16 38 M96 250 l16 -38 M204 206 v44 M204 206 l-16 38 M204 250 l-16 -38"/></g>
+        <!-- 車上甲士＋長兵 -->
+        <circle cx="130" cy="106" r="11"/>
+        <path d="M126 118 l8 30 M130 122 v34" stroke="#070a0f" stroke-width="8" fill="none"/>
+        <path d="M168 66 v-52" stroke="#070a0f" stroke-width="6"/>
+        <path d="M168 14 l-12 10 l12 6 Z" fill="#070a0f"/>
+        <g stroke="#f5c76a" stroke-width="1.6" opacity="0.5" fill="none"><path d="M78 190 l30 -4 M188 190 l30 -4"/></g>
+      </g>
+    </g>
+    <rect x="6" y="240" width="344" height="84" fill="#0a0f16" opacity="0.72"/>
+    <rect x="18" y="248" width="320" height="66" rx="4" fill="#04070c" opacity="0.92"/>
+    <text x="32" y="292" font-family="KaiTi,SimSun" font-size="32" fill="#ffd54f">乘廣王卒</text>
+    <text x="150" y="278" font-family="SimSun" font-size="14" fill="#c9b98a">車載強弓 · 養由基為右</text>
+    <text x="150" y="300" font-family="SimSun" font-size="13" fill="#7d8c96">推斷《左傳》</text>
+  </g>
+
+  <!-- ════ 胡騎 ════ -->
+  <g transform="translate(800,70)">
+    <rect width="356" height="330" rx="8" fill="url(#bg)" stroke="#8a6d3b" stroke-width="2"/>
+    <rect x="6" y="6" width="344" height="318" rx="6" fill="url(#hui)"/>
+    <ellipse cx="178" cy="130" rx="150" ry="110" fill="url(#glow)"/>
+    <g fill="#0a0f16" filter="url(#rough)">
+      <path d="M10 96 q90 -26 180 -2 q90 24 156 -8 L346 140 L10 140 Z"/>
+      <path d="M10 250 q110 -20 200 6 q70 18 136 -10 L346 286 L10 286 Z"/>
+    </g>
+    <!-- 奔騎射姿剪影 -->
+    <g filter="url(#rough)">
+      <g fill="none" stroke="#ffd54f" stroke-width="4" opacity="0.9" transform="translate(-4,-3)">
+        <path d="M92 190 q6 -34 40 -44 l60 -4 q30 6 36 30 l-10 12 l-116 10 q-14 6 -10 -4 Z"/>
+        <path d="M132 146 l30 -34 l24 -6 M176 106 q-4 -26 10 -40"/>
+        <path d="M210 108 q34 -30 62 -20"/>
+      </g>
+      <g fill="#070a0f">
+        <path d="M92 190 q6 -34 40 -44 l60 -4 q30 6 36 30 l-10 12 l-116 10 q-14 6 -10 -4 Z"/>
+        <path d="M132 146 l30 -34 l24 -6 Z M176 106 q-4 -26 10 -40 Z"/>
+        <!-- 騎手 -->
+        <circle cx="216" cy="86" r="13"/>
+        <path d="M206 100 q-8 20 4 34 l16 -4 q8 -16 4 -30 Z"/>
+        <!-- 弓滿月 -->
+        <path d="M262 96 q-28 44 8 88" fill="none" stroke="#070a0f" stroke-width="6"/>
+        <path d="M258 100 L322 148" stroke="#070a0f" stroke-width="4"/>
+        <!-- 馬鬃鬚 -->
+        <path d="M148 112 q20 -12 44 -6" stroke="#070a0f" stroke-width="5" fill="none"/>
+        <path d="M92 190 q-22 8 -38 2" stroke="#070a0f" stroke-width="7" fill="none"/>
+        <g stroke="#f5c76a" stroke-width="1.6" opacity="0.5" fill="none"><path d="M120 160 l60 -6 M126 178 l64 -6"/></g>
+      </g>
+    </g>
+    <rect x="6" y="240" width="344" height="84" fill="#0a0f16" opacity="0.72"/>
+    <rect x="18" y="248" width="320" height="66" rx="4" fill="#04070c" opacity="0.92"/>
+    <text x="32" y="292" font-family="KaiTi,SimSun" font-size="32" fill="#ffd54f">胡騎</text>
+    <text x="140" y="278" font-family="SimSun" font-size="14" fill="#c9b98a">趙武靈王胡服騎射</text>
+    <text x="140" y="300" font-family="SimSun" font-size="13" fill="#7d8c96">證《史記·趙世家》</text>
+  </g>
+
+  <!-- ════ 魏武卒（銳士） ════ -->
+  <g transform="translate(24,420)">
+    <rect width="356" height="330" rx="8" fill="url(#bg)" stroke="#8a6d3b" stroke-width="2"/>
+    <rect x="6" y="6" width="344" height="318" rx="6" fill="url(#hui)"/>
+    <ellipse cx="178" cy="120" rx="150" ry="110" fill="url(#glow)"/>
+    <g fill="#0a0f16" filter="url(#rough)">
+      <path d="M10 88 q90 -26 180 -2 q90 24 156 -8 L346 132 L10 132 Z"/>
+      <path d="M10 250 q110 -20 200 6 q70 18 136 -10 L346 286 L10 286 Z"/>
+    </g>
+    <!-- 重甲方陣：前排大俑＋後排戈林 -->
+    <g filter="url(#rough)">
+      <g fill="none" stroke="#ffd54f" stroke-width="4" opacity="0.9" transform="translate(-4,-3)">
+        <path d="M128 96 q22 -12 40 0 l6 22 l-10 8 l26 18 l-4 30 l-24 6 l4 96 l22 24 l-116 0 l22 -24 l4 -96 l-24 -6 l-4 -30 l26 -18 l-10 -8 l6 -22 q18 -12 40 0 Z"/>
+      </g>
+      <g fill="#070a0f">
+        <path d="M128 96 q22 -12 40 0 l6 22 l-10 8 l26 18 l-4 30 l-24 6 l4 96 l22 24 l-116 0 l22 -24 l4 -96 l-24 -6 l-4 -30 l26 -18 l-10 -8 l6 -22 q18 -12 40 0 Z"/>
+        <!-- 後排戈林 -->
+        <g stroke="#070a0f" stroke-width="6"><path d="M250 230 L272 120 M292 234 L312 132 M228 232 L246 130"/></g>
+        <g>
+          <path d="M272 120 l-14 10 l14 6 Z M312 132 l-14 10 l14 6 Z M246 130 l-14 10 l14 6 Z"/>
+          <path d="M258 120 h28 M298 132 h28 M232 130 h28" stroke="#070a0f" stroke-width="5"/>
+        </g>
+        <!-- 甲刻線 -->
+        <g stroke="#f5c76a" stroke-width="1.6" opacity="0.55" fill="none">
+          <path d="M116 190 l64 -2 M112 216 l70 -2 M120 242 l58 -2"/>
+          <path d="M134 176 l-4 78 M148 172 l-2 84 M162 172 l2 84"/>
+        </g>
+      </g>
+    </g>
+    <rect x="6" y="240" width="344" height="84" fill="#0a0f16" opacity="0.72"/>
+    <rect x="18" y="248" width="320" height="66" rx="4" fill="#04070c" opacity="0.92"/>
+    <text x="32" y="292" font-family="KaiTi,SimSun" font-size="32" fill="#ffd54f">魏·武卒</text>
+    <text x="146" y="278" font-family="SimSun" font-size="14" fill="#c9b98a">齊之技擊不可遇魏之武卒</text>
+    <text x="146" y="300" font-family="SimSun" font-size="13" fill="#7d8c96">證《荀子·議兵》</text>
+  </g>
+
+  <!-- ════ 水師 ════ -->
+  <g transform="translate(412,420)">
+    <rect width="356" height="330" rx="8" fill="url(#bg)" stroke="#8a6d3b" stroke-width="2"/>
+    <rect x="6" y="6" width="344" height="318" rx="6" fill="url(#hui)"/>
+    <ellipse cx="178" cy="110" rx="150" ry="100" fill="url(#glow)"/>
+    <g fill="#0a0f16" filter="url(#rough)">
+      <path d="M10 84 q90 -26 180 -2 q90 24 156 -8 L346 128 L10 128 Z"/>
+    </g>
+    <!-- 戰船剪影＋水面 -->
+    <g filter="url(#rough)">
+      <g fill="none" stroke="#ffd54f" stroke-width="4" opacity="0.9" transform="translate(-4,-3)">
+        <path d="M56 170 q110 36 220 0 l-30 40 q-80 16 -160 0 Z"/>
+        <path d="M166 168 v-72 h76"/>
+      </g>
+      <g fill="#070a0f">
+        <path d="M56 170 q110 36 220 0 l-30 40 q-80 16 -160 0 Z"/>
+        <path d="M166 168 v-72 h76 v10 h-66 v62 Z"/>
+        <path d="M242 96 q44 12 38 54 l-38 -10 Z"/>
+        <!-- 槳手 -->
+        <circle cx="96" cy="140" r="8"/><circle cx="126" cy="140" r="8"/><circle cx="156" cy="140" r="8"/>
+        <path d="M96 148 l-16 22 M126 148 l-16 22 M156 148 l-16 22" stroke="#070a0f" stroke-width="5" fill="none"/>
+        <g stroke="#f5c76a" stroke-width="1.6" opacity="0.5" fill="none"><path d="M76 164 l70 6 M76 180 l74 6"/></g>
+      </g>
+      <!-- 水波反光 -->
+      <g stroke="#f5c76a" stroke-width="2" opacity="0.5" fill="none">
+        <path d="M60 236 q22 8 44 0 q22 -8 44 0 q22 8 44 0 q22 -8 44 0 q22 8 44 0"/>
+        <path d="M90 258 q18 6 36 0 q18 -6 36 0 q18 6 36 0" opacity="0.6"/>
+      </g>
+    </g>
+    <rect x="6" y="240" width="344" height="84" fill="#0a0f16" opacity="0.72"/>
+    <rect x="18" y="248" width="320" height="66" rx="4" fill="#04070c" opacity="0.92"/>
+    <text x="32" y="292" font-family="KaiTi,SimSun" font-size="32" fill="#ffd54f">水師</text>
+    <text x="136" y="278" font-family="SimSun" font-size="14" fill="#c9b98a">大舸戰船 · 江河渡戰</text>
+    <text x="136" y="300" font-family="SimSun" font-size="13" fill="#7d8c96">設（編制無直接記載）</text>
+  </g>
+
+  <!-- ════ 戈士 ════ -->
+  <g transform="translate(800,420)">
+    <rect width="356" height="330" rx="8" fill="url(#bg)" stroke="#8a6d3b" stroke-width="2"/>
+    <rect x="6" y="6" width="344" height="318" rx="6" fill="url(#hui)"/>
+    <ellipse cx="178" cy="120" rx="150" ry="110" fill="url(#glow)"/>
+    <g fill="#0a0f16" filter="url(#rough)">
+      <path d="M10 88 q90 -26 180 -2 q90 24 156 -8 L346 132 L10 132 Z"/>
+      <path d="M10 250 q110 -20 200 6 q70 18 136 -10 L346 286 L10 286 Z"/>
+    </g>
+    <!-- 突刺戈士剪影 -->
+    <g filter="url(#rough)">
+      <g fill="none" stroke="#ffd54f" stroke-width="4" opacity="0.9" transform="translate(-4,-3)">
+        <path d="M120 110 q18 -10 34 0 l4 20 l-8 6 l18 14 l-2 26 l-18 4 l2 80 l16 26 l-96 0 l16 -26 l2 -80 l-18 -4 l-2 -26 l18 -14 l-8 -6 l4 -20 q16 -10 34 0 Z"/>
+      </g>
+      <g fill="#070a0f">
+        <path d="M120 110 q18 -10 34 0 l4 20 l-8 6 l18 14 l-2 26 l-18 4 l2 80 l16 26 l-96 0 l16 -26 l2 -80 l-18 -4 l-2 -26 l18 -14 l-8 -6 l4 -20 q16 -10 34 0 Z"/>
+        <!-- 平刺長戈 -->
+        <path d="M170 176 L322 138" stroke="#070a0f" stroke-width="8"/>
+        <path d="M322 138 q-6 -22 10 -32 q10 16 6 34 Z"/>
+        <path d="M318 150 h22" stroke="#070a0f" stroke-width="5"/>
+        <g stroke="#f5c76a" stroke-width="1.6" opacity="0.55" fill="none">
+          <path d="M104 200 l56 -2 M100 226 l60 -2"/>
+          <path d="M120 188 l-2 66 M136 184 l-2 72"/>
+        </g>
+      </g>
+    </g>
+    <rect x="6" y="240" width="344" height="84" fill="#0a0f16" opacity="0.72"/>
+    <rect x="18" y="248" width="320" height="66" rx="4" fill="#04070c" opacity="0.92"/>
+    <text x="32" y="292" font-family="KaiTi,SimSun" font-size="32" fill="#ffd54f">戈士</text>
+    <text x="140" y="278" font-family="SimSun" font-size="14" fill="#c9b98a">執干戈以衛社稷</text>
+    <text x="140" y="300" font-family="SimSun" font-size="13" fill="#7d8c96">推斷《左傳》</text>
+  </g>
+
+  <rect width="1180" height="780" filter="url(#grain)"/>
+</svg>

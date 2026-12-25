@@ -28,3 +28,7 @@ zhanguo-godot/e2e/screenshots/
 node_modules/
 test-results/
 playwright-report/
+
+# 离线分发包（本地产物，不入库）
+dist_win/
+zhanguo-godot/.git_absorbed/
